@@ -1,0 +1,36 @@
+{
+  "name": "jutter",
+  "version": "0.1.0",
+  "description": "A simple and declarative JavaScript framework for building user interfaces.",
+  "main": "dist/index.js",
+  "module": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "bin": {
+    "jutter": "./cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/vugarsafarzada/jutter.git"
+  },
+  "homepage": "https://github.com/vugarsafarzada/jutter#readme",
+  "keywords": [
+    "framework",
+    "ui",
+    "declarative",
+    "frontend"
+  ],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "typescript": "^4.5.0"
+  },
+  "files": [
+    "dist",
+    "cli.js",
+    "template"
+  ]
+}

@@ -1,0 +1,30 @@
+name: Publish Package to npmjs
+
+on:
+  release:
+    types: [created]
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      id-token: write # This is required for passwordless deployment
+    environment:
+      name: release
+      url: https://www.npmjs.com/package/jutter # optional: will be shown in the GitHub UI
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v3
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v3
+        with:
+          node-version: 18
+          registry-url: 'https://registry.npmjs.org/'
+          
+      - name: Install dependencies and build
+        run: npm ci && npm run build
+        
+      - name: Publish package with provenance
+        run: npm publish --provenance

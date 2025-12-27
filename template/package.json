@@ -1,0 +1,21 @@
+{
+  "name": "jutter-app",
+  "version": "0.2.0",
+  "description": "A new jutter application.",
+  "source": "index.html",
+  "scripts": {
+    "start": "parcel index.html",
+    "build": "parcel build index.html"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "jutter": "^0.1.0"
+  },
+  "devDependencies": {
+    "@parcel/transformer-sass": "^2.16.3",
+    "parcel": "latest"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "name": "jutter-example",
+  "version": "1.0.0",
+  "description": "Example application for the jutter framework.",
+  "source": "index.html",
+  "scripts": {
+    "start": "parcel index.html",
+    "build": "parcel build index.html"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "jutter": "file:.."
+  },
+  "devDependencies": {
+    "@parcel/transformer-sass": "^2.16.3",
+    "parcel": "latest"
+  }
+}
