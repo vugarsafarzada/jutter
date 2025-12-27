@@ -1,4 +1,4 @@
-declare class DomElement {
+export declare class DomElement {
     element: HTMLElement;
     constructor(tagName: string, ...children: (DomElement | HTMLElement | string)[]);
     private addChildren;
@@ -29,5 +29,5 @@ export declare abstract class Component<S extends object = {}> {
     private update;
     _mount(selector: string): HTMLElement;
 }
-export declare function render(selector: string, component: Component): void;
+export declare function render(selector: string, component: Component | DomElement): void;
 export {};

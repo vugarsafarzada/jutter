@@ -1,6 +1,6 @@
 "use strict";
 Object.defineProperty(exports, "__esModule", { value: true });
-exports.render = exports.Component = exports.button = exports.input = exports.img = exports.span = exports.a = exports.p = exports.h1 = exports.div = void 0;
+exports.render = exports.Component = exports.button = exports.input = exports.img = exports.span = exports.a = exports.p = exports.h1 = exports.div = exports.DomElement = void 0;
 // A simple DOM element wrapper
 class DomElement {
     constructor(tagName, ...children) {
@@ -49,6 +49,7 @@ class DomElement {
         return this.element;
     }
 }
+exports.DomElement = DomElement;
 // Factory functions for creating elements
 const div = (...children) => new DomElement('div', ...children);
 exports.div = div;
@@ -102,7 +103,12 @@ function render(selector, component) {
     const app = document.querySelector(selector);
     if (app) {
         app.innerHTML = '';
-        app.appendChild(component._mount(selector));
+        if (component instanceof Component) {
+            app.appendChild(component._mount(selector));
+        }
+        else if (component instanceof DomElement) {
+            app.appendChild(component.render());
+        }
     }
 }
 exports.render = render;
