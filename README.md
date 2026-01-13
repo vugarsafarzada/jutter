@@ -1,10 +1,36 @@
 # jutter
 
-**jutter** is a simple and declarative JavaScript framework for building user interfaces, inspired by component-based architecture. It allows you to build a web application's UI using a declarative, function-based syntax.
+**jutter** is a lightweight, declarative JavaScript framework for building user interfaces. It leverages a component-based architecture and a functional syntax to create DOM elements, making it easy to build interactive web applications without the overhead of a virtual DOM or complex build steps.
 
-## Get Started
+## Table of Contents
 
-The quickest way to start building with `jutter` is by creating a new project using our command-line tool.
+- Installation
+- Getting Started
+    - CLI
+    - Manual Setup
+- Core Concepts
+    - Elements
+    - Components & State
+    - Event Handling
+    - Styling & Attributes
+- API Reference
+- Examples
+
+## Installation
+
+You can install Jutter via npm or yarn:
+
+```bash
+npm install jutter
+# or
+yarn add jutter
+```
+
+## Getting Started
+
+### CLI
+
+The quickest way to start building with `jutter` is by creating a new project using our command-line tool:
 
 ```bash
 npx jutter create my-jutter-app
