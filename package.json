@@ -1,6 +1,6 @@
 {
   "name": "jutter",
-  "version": "0.2.3",
+  "version": "0.2.4",
   "description": "A simple and declarative JavaScript framework for building user interfaces.",
   "main": "dist/index.js",
   "module": "dist/index.js",
